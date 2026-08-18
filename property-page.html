@@ -781,73 +781,185 @@
       </div>
     </div>
 
-    <!-- LOCATION INFO -->
-<div class="sec">
-  <h2 class="sec-title">Location Information</h2>
-  
-  <div class="desc">
-    <p>Well located, this property benefits from a wide range of local schools, a National Rail station a short walk away and good local amenities.</p>
-  </div>
-
-  <h3>Schools</h3>
-  
-  <h4>Primary Schools</h4>
-  <p>There are six good or outstanding primary schools within two miles, including <a href="#">Tadworth Primary School</a> (rated Good by Ofsted, about a mile), <a href="#">Epsom Downs Community School & Early Years Centres</a> (rated Good by Ofsted, 1.6 miles), and <a href="#">Kingswood Primary School</a> (rated Good by Ofsted, 1.8 miles).</p>
-
-  <h4>Secondary Schools</h4>
-  <p>There are six good or outstanding secondary schools within five miles, including <a href="#">St Bede's School</a> (rated Outstanding by Ofsted, 3.2 miles) and <a href="#">The Beacon School</a> (rated Good by Ofsted, 3.2 miles).</p>
-
-  <h4>Independent Schools</h4>
-  <p><a href="#">Aberdour School</a> (just over a mile), <a href="#">Chinthurst School</a> (1.5 miles), <a href="#">Epsom College</a> (3 miles), and <a href="#">Reigate Grammar School</a> (3.8 miles).</p>
-
-  <h4>Top Performers</h4>
-  <p><a href="#">Walton-on-the-Hill Primary School</a> ranks in the top 13% nationally. <a href="#">Harris Academy Sutton</a> ranks in the top 8% at GCSE level. <a href="#">The Beacon School</a> (1.7 miles) and <a href="#">St Bede's School</a> (3.2 miles) both offer sixth form provision for A-Level or equivalent study.</p>
-
-  <h4>Catchment</h4>
-  <p><a href="#">Kingswood Primary School</a> is likely within catchment at primary level. <a href="#">St Bede's School</a> is likely within catchment at secondary level.</p>
-
-  <h4>Detailed School List</h4>
-  <ul>
-    <li><a href="#">Tadworth Primary School</a> — Primary, 1.05 miles (rated Good by Ofsted)</li>
-    <li><a href="#">Aberdour School</a> — Independent Primary, 1.37 miles</li>
-    <li><a href="#">Chinthurst School</a> — Independent Primary, 1.46 miles</li>
-    <li><a href="#">Epsom Downs Community School & Early Years Centres</a> — Primary, 1.58 miles (rated Good by Ofsted)</li>
-    <li><a href="#">Kingswood Primary School</a> — Primary, 1.77 miles (rated Good by Ofsted)</li>
-    <li><a href="#">The Beacon School</a> — Secondary, 1.69 miles (rated Requires improvement by Ofsted)</li>
-    <li><a href="#">Epsom College</a> — Independent Secondary, 3.03 miles</li>
-    <li><a href="#">St Bede's School</a> — Secondary, 3.15 miles (rated Outstanding by Ofsted)</li>
-  </ul>
-
-  <h3>Transport Links</h3>
-  <ul>
-    <li><a href="#">Kingswood station</a> (National Rail) is the nearest connection, about an 8 minute walk (0.38 miles)</li>
-    <li><a href="#">Tadworth</a> (National Rail) — 1.4 miles</li>
-    <li><a href="#">Chipshead</a> (National Rail) — 1.9 miles</li>
-    <li><a href="#">Tattenharn Corner</a> (National Rail) — 2.03 miles</li>
-    <li><a href="#">Banstead</a> (National Rail) — 2.62 miles</li>
-    <li><a href="#">Epsom Downs</a> (National Rail) — 2.60 miles</li>
-    <li>Bus services are within easy reach, the closest stop (Mill Road) around a 17 minute walk away</li>
-    <li>Further rail connections available at <a href="#">Tadworth</a> (1.4 miles) and <a href="#">Chipshead</a> (1.9 miles)</li>
-  </ul>
-
-  <h3>Food and Drinks</h3>
-  <ul>
-    <li><a href="#">Kingswood Lawn Tennis Club</a> — Restaurant/Cafe, 0.46 miles (approx. 9 min walk)</li>
-    <li><a href="#">Kingswood Golf And Country Club</a> — Restaurant/Cafe, 0.51 miles (approx. 10 min walk)</li>
-    <li><a href="#">The Kingswood Arms</a> — Pub/Bar, 0.52 miles (approx. 10 min walk)</li>
-    <li>Kingswood village also offers a comprehensive parade of local restaurants, cafes, and The Kingswood Arms public house</li>
-  </ul>
-
-  <h3>Amenities</h3>
-  <ul>
-    <li><a href="#">Kingswood Post Office</a> — Post Office, 0.52 miles (approx. 10 min walk)</li>
-    <li><a href="#">Kingswood Village Store</a> — Convenience Store, 0.52 miles (approx. 10 min walk)</li>
-    <li><a href="#">Kingswood Golf And Country Club</a> — Health & Fitness, 0.51 miles (approx. 5 min walk)</li>
-    <li>Day-to-day essentials are well covered with the Post Office and Village Store both approximately a 10 minute walk</li>
-    <li>Health and fitness facilities available at <a href="#">Kingswood Golf And Country Club</a> (a 5 minute walk)</li>
-  </ul>
-
+    <!-- ========== LOCAL AREA SUMMARY — STYLES ========== -->
+<style>
+  .las-section {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    color: #40454A;
+    font-size: 15px;
+    line-height: 1.7;
+    margin-top: 24px;
+  }
+ 
+  .las-section h3.las-main-heading {
+    font-family: 'Georgia', 'Times New Roman', serif;
+    font-size: 22px;
+    font-weight: 600;
+    color: #1a1a1a;
+    border-bottom: 1px solid #E2E2E2;
+    padding-bottom: 12px;
+    margin-bottom: 20px;
+  }
+ 
+  .las-section .las-intro {
+    margin-bottom: 24px;
+  }
+ 
+  .las-section h2 {
+    font-family: 'Georgia', 'Times New Roman', serif;
+    font-size: 18px;
+    font-weight: 600;
+    color: #1a1a1a;
+    margin-top: 32px;
+    margin-bottom: 12px;
+  }
+ 
+  /* Summary bullets (bold label + detail) */
+  .las-section .las-summary-list {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 16px 0;
+  }
+ 
+  .las-section .las-summary-list li {
+    margin-bottom: 6px;
+    font-size: 15px;
+    line-height: 1.7;
+    color: #40454A;
+  }
+ 
+  .las-section .las-summary-list li strong {
+    font-weight: 600;
+  }
+ 
+  /* Detail bullets (school names etc.) */
+  .las-section .las-detail-list {
+    list-style: disc;
+    padding-left: 24px;
+    margin: 0 0 24px 4px;
+  }
+ 
+  .las-section .las-detail-list li {
+    font-size: 14px;
+    line-height: 1.7;
+    color: #6A7278;
+    margin-bottom: 4px;
+  }
+ 
+  /* Standard disc bullets */
+  .las-section .las-bullets {
+    list-style: disc;
+    padding-left: 24px;
+    margin: 0 0 24px 4px;
+  }
+ 
+  .las-section .las-bullets li {
+    font-size: 15px;
+    line-height: 1.7;
+    color: #40454A;
+    margin-bottom: 6px;
+  }
+ 
+  /* Attribution */
+  .las-section .las-attribution {
+    font-size: 12px;
+    color: #8A9099;
+    margin-top: 24px;
+  }
+ 
+  .las-section .las-attribution a {
+    color: #A78F51;
+    text-decoration: none;
+  }
+ 
+  .las-section .las-attribution a:hover {
+    text-decoration: underline;
+  }
+</style>
+ 
+ 
+<!-- ========== LOCAL AREA SUMMARY — HTML ========== -->
+<div class="las-section">
+ 
+<h3 class="las-main-heading">Local Area Summary</h3>
+ 
+<!-- Intro paragraph (kept as-is from original) -->
+<p class="las-intro">
+    Well located, this property benefits from a wide range of local schools, a National Rail station a short walk away and good local amenities.
+</p>
+ 
+ 
+<!-- ===== SCHOOLS ===== -->
+<h2>Schools</h2>
+ 
+<ul class="las-summary-list">
+<li><strong>Primary Schools:</strong> There are six good or outstanding primary schools within two miles, including Tadworth Primary School (rated Good by Ofsted, about a mile), Epsom Downs Community School &amp; Early Years Centres (rated Good by Ofsted, 1.6 miles), and Kingswood Primary School (rated Good by Ofsted, 1.8 miles)</li>
+<li><strong>Secondary Schools:</strong> There are six good or outstanding secondary schools within five miles, including St Bede's School (rated Outstanding by Ofsted, 3.2 miles) and East Surrey College (rated Good by Ofsted, 3.2 miles)</li>
+<li><strong>Independent Schools:</strong> Aberdour School (just over a mile), Chinthurst School (1.5 miles), Epsom College (3 miles), and Reigate Grammar School (3.8 miles)</li>
+<li><strong>Top Performers:</strong> Walton-on-the-Hill Primary School ranks in the top 13% nationally; Harris Academy Sutton ranks in the top 8% at GCSE level</li>
+<li><strong>Sixth Form:</strong> The Beacon School (1.7 miles) and St Bede's School (3.2 miles) both offer sixth form provision for A-level or equivalent study</li>
+<li><strong>Catchment:</strong> Kingswood Primary School is likely within catchment at primary level; St Bede's School is likely within catchment at secondary level</li>
+</ul>
+ 
+<ul class="las-detail-list">
+<li>Tadworth Primary School — Primary, 1.05 miles (rated Good by Ofsted)</li>
+<li>Aberdour School — Independent Primary, 1.37 miles</li>
+<li>Chinthurst School — Independent Primary, 1.46 miles</li>
+<li>Epsom Downs Community School &amp; Early Years Centres — Primary, 1.58 miles (rated Good by Ofsted)</li>
+<li>Kingswood Primary School — Primary, 1.77 miles (rated Good by Ofsted)</li>
+<li>The Beacon School — Secondary, 1.69 miles (rated Requires improvement by Ofsted)</li>
+<li>St Bede's School — Secondary, 3.15 miles (rated Outstanding by Ofsted)</li>
+<li>East Surrey College — Secondary, 3.18 miles (rated Good by Ofsted)</li>
+</ul>
+ 
+ 
+<!-- ===== TRANSPORT LINKS ===== -->
+<h2>Transport Links</h2>
+ 
+<ul class="las-bullets">
+<li>Kingswood station (National Rail) is the nearest connection, about an 8 minute walk (0.38 miles)</li>
+<li>Tadworth (National Rail) — 1.4 miles</li>
+<li>Chipstead (National Rail) — 1.9 miles</li>
+<li>Tattenham Corner (National Rail) — 2.03 miles</li>
+<li>Banstead (National Rail) — 2.62 miles</li>
+<li>Epsom Downs (National Rail) — 2.69 miles</li>
+<li>Bus services are within easy reach, the closest stop (Mill Road) around a 17 minute walk away</li>
+<li>Further rail connections available at Woodmansterne (2.85 miles), Merstham (3.01 miles) and Coulsdon South (3.27 miles)</li>
+</ul>
+ 
+ 
+<!-- ===== FOOD AND DRINKS ===== -->
+<h2>Food and Drinks</h2>
+ 
+<ul class="las-bullets">
+<li>Kingswood Lawn Tennis Club — Restaurant/Cafe, 0.46 miles (approx. 9 min walk)</li>
+<li>Kingswood Golf And Country Club — Restaurant/Cafe, 0.51 miles (approx. 10 min walk)</li>
+<li>The Kingswood Arms — Pub/Bar, 0.52 miles (approx. 10 min walk)</li>
+<li>Kingswood village also offers a comprehensive parade of local restaurants, cafes, and The Kingswood Arms public house</li>
+</ul>
+ 
+ 
+<!-- ===== AMENITIES ===== -->
+<h2>Amenities</h2>
+ 
+<ul class="las-bullets">
+<li>Kingswood Post Office — Post Office, 0.52 miles (approx. 10 min walk)</li>
+<li>Kingswood Village Store — Convenience Store, 0.52 miles (approx. 10 min walk)</li>
+<li>Kingswood Golf And Country Club — Health &amp; Fitness, 0.51 miles (approx. 5 min walk)</li>
+<li>Day-to-day essentials are well covered with the Post Office and Village Store both approximately a 10 minute walk</li>
+<li>Health and fitness facilities available at Kingswood Golf And Country Club (a 5 minute walk)</li>
+</ul>
+ 
+ 
+<!-- Attribution -->
+<p class="las-attribution">
+    Local area data provided by
+<a href="https://www.locrating.com/school_catchment_areas.aspx?lat=51.292&amp;lng=-0.20355" target="_blank" rel="noopener noreferrer">Locrating</a>.
+    School admissions are never certain and criteria can vary between schools and over time. Always check with the school's admission authority for current arrangements. This data is provided for informational purposes only.
+</p>
+ 
 </div>
+<!-- ========== END LOCAL AREA SUMMARY ========== -->
 
     <!-- MARKET INSIGHTS -->
     <div class="sec">
